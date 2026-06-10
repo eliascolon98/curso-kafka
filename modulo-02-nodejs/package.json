@@ -1,0 +1,13 @@
+{
+  "name": "modulo-02-nodejs",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "admin": "node admin.js",
+    "producer": "node producer.js",
+    "consumer": "node consumer.js"
+  },
+  "dependencies": {
+    "kafkajs": "^2.2.4"
+  }
+}

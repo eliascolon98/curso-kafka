@@ -1,0 +1,16 @@
+{
+  "name": "modulo-03-proyecto-pedidos",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "setup": "node setup.js",
+    "api": "node api/server.js",
+    "worker:inventario": "node workers/inventario.js",
+    "worker:notificaciones": "node workers/notificaciones.js",
+    "simular": "node simular-pedidos.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "kafkajs": "^2.2.4"
+  }
+}

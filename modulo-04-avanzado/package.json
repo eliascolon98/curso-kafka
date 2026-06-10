@@ -1,0 +1,15 @@
+{
+  "name": "modulo-04-avanzado",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "setup": "node setup.js",
+    "producer": "node producer-pagos.js",
+    "worker": "node worker-retry-dlq.js",
+    "dlq-monitor": "node dlq-monitor.js",
+    "transacciones": "node transacciones.js"
+  },
+  "dependencies": {
+    "kafkajs": "^2.2.4"
+  }
+}
