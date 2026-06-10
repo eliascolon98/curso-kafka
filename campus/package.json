@@ -1,0 +1,13 @@
+{
+  "name": "kafka-campus",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interfaz interactiva del curso de Kafka: lecciones, simuladores, laboratorio en vivo y quizzes",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "kafkajs": "^2.2.4"
+  }
+}

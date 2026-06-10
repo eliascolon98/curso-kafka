@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kafka Campus — Curso interactivo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-icon">⚡</span>
+        <div>
+          <h1>Kafka Campus</h1>
+          <p>de 0 a experto</p>
+        </div>
+      </div>
+      <div class="progress-global">
+        <div class="progress-bar"><div id="progress-fill" class="progress-fill"></div></div>
+        <span id="progress-label">0 / 7 módulos</span>
+      </div>
+      <nav id="nav-modulos"></nav>
+      <div class="kafka-status" id="kafka-status">
+        <span class="dot offline"></span> Conectando...
+      </div>
+    </aside>
+    <main id="main" class="main"></main>
+  </div>
+  <script src="content.js"></script>
+  <script src="sims.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

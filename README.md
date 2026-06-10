@@ -13,6 +13,25 @@ con un módulo final dedicado a **AWS MSK** (el servicio gestionado de Kafka en 
 - Node.js 18+ (los ejemplos usan `kafkajs`)
 - Un editor de texto
 
+## 🎓 Campus interactivo (recomendado)
+
+El curso incluye una interfaz web con **simuladores interactivos** (particiones,
+rebalanceos, failover de brokers, retry/DLQ, evolución de esquemas...), un
+**laboratorio en vivo** conectado a tu Kafka real de Docker, y un **test por
+módulo** (80% para aprobar, reintentos ilimitados, progreso guardado):
+
+```bash
+cd campus
+npm install
+npm start          # → http://localhost:3500
+```
+
+Para los laboratorios en vivo, levanta además el Kafka de cualquier módulo
+(`cd modulo-01-fundamentos && docker compose up -d`). El indicador de conexión
+está abajo a la izquierda del campus.
+
+Flujo recomendado por módulo: **README de la carpeta → labs del campus → test del campus**.
+
 ## Roadmap del curso
 
 | Módulo | Tema | Nivel | Tiempo estimado |
